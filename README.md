@@ -2,14 +2,14 @@
 
 31 skills for [Claude Code](https://claude.ai/code) covering the full academic research paper lifecycle — from literature search to slide generation — plus GitHub repository analysis for research topics.
 
-Extracted from 17 GitHub repos studying LLM-agent-driven research automation. See [SKILLS_DESIGN.md](/Users/lingzhi/Code/research-engine/SKILLS_DESIGN.md) for the original design specifications.
+Extracted from 17 GitHub repos studying LLM-agent-driven research automation. See [SKILLS_DESIGN.md](SKILLS_DESIGN.md) for the original design specifications.
 
 ## Installation
 
 ### One-line install
 
 ```bash
-npx skills add lingzhi227/agent-research-skills -g -a claude-code
+npx skills add leether/agent-research-skills -g -a claude-code
 ```
 
 > Use the `-g` (global) flag. Scripts use `~/.claude/skills/` paths that require global installation.
@@ -17,7 +17,7 @@ npx skills add lingzhi227/agent-research-skills -g -a claude-code
 ### Post-install setup
 
 ```bash
-git clone https://github.com/lingzhi227/agent-research-skills.git /tmp/agent-research-skills
+git clone https://github.com/leether/agent-research-skills.git /tmp/agent-research-skills
 /tmp/agent-research-skills/install.sh
 rm -rf /tmp/agent-research-skills
 ```
