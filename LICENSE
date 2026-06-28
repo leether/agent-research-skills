@@ -1,0 +1,47 @@
+MIT License
+
+Copyright (c) 2026 leether
+
+This MIT License applies ONLY to original material authored in this fork
+(i.e. content added in commits after the fork point from
+lingzhi227/agent-research-skills). It does not override, supersede, or
+relicense any pre-existing material inherited from upstream or from the
+third-party source repositories documented in SOURCES.md.
+
+Material inherited from the upstream project, and material distilled or
+adapted from third-party sources (AI-Scientist, data-to-paper, STORM,
+AgentLaboratory, and others listed in SOURCES.md), remains governed by the
+respective licenses of those projects. In particular:
+
+  * Derivative works of Sakana AI's AI-Scientist / AI-Scientist-v2 are subject
+    to "The AI Scientist Source Code License v1.0", which requires that the
+    full license text accompany any redistribution. See
+    https://github.com/sakanaai/ai-scientist/blob/main/LICENSE
+
+  * Several source repositories (AI-Researcher, ChatReviewer, MatPlotAgent)
+    carry no license and are therefore "all rights reserved" by default.
+    Re-distributors should obtain clarification from those maintainers before
+    redistributing material derived from them.
+
+For the complete provenance record, including per-source license status and
+which skills derive from which source, see SOURCES.md.
+
+-----------------------------------------------------------------------
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

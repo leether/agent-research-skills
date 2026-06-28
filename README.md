@@ -2,14 +2,14 @@
 
 31 skills for [Claude Code](https://claude.ai/code) covering the full academic research paper lifecycle — from literature search to slide generation — plus GitHub repository analysis for research topics.
 
-Extracted from 17 GitHub repos studying LLM-agent-driven research automation. See [SKILLS_DESIGN.md](/Users/lingzhi/Code/research-engine/SKILLS_DESIGN.md) for the original design specifications.
+Extracted from prior open-source projects studying LLM-agent-driven research automation. See [SKILLS_DESIGN.md](SKILLS_DESIGN.md) for the original design specifications, and [SOURCES.md](SOURCES.md) for the verified provenance and per-source licensing.
 
 ## Installation
 
 ### One-line install
 
 ```bash
-npx skills add lingzhi227/agent-research-skills -g -a claude-code
+npx skills add leether/agent-research-skills -g -a claude-code
 ```
 
 > Use the `-g` (global) flag. Scripts use `~/.claude/skills/` paths that require global installation.
@@ -17,7 +17,7 @@ npx skills add lingzhi227/agent-research-skills -g -a claude-code
 ### Post-install setup
 
 ```bash
-git clone https://github.com/lingzhi227/agent-research-skills.git /tmp/agent-research-skills
+git clone https://github.com/leether/agent-research-skills.git /tmp/agent-research-skills
 /tmp/agent-research-skills/install.sh
 rm -rf /tmp/agent-research-skills
 ```
@@ -181,3 +181,24 @@ skills/<skill-name>/
 - [Claude Code](https://claude.ai/code)
 - Python 3
 - Optional: PyMuPDF, numpy, scipy (see installation)
+
+## Sources & Licensing
+
+The skills in this repo are distilled from prior open-source projects on
+LLM-agent-driven research automation. The upstream README describes these as
+"17 GitHub repos"; a verified provenance audit reconciled **14 distinct source
+repositories**, each with its own license. This matters because several sources
+are **not** permissively licensed:
+
+- **AI-Scientist / AI-Scientist-v2** use Sakana AI's custom *Responsible AI*
+  license, which **requires the full license text to accompany any derivative
+  redistribution** and imposes use restrictions (e.g. a disclosure clause for
+  machine-generated manuscripts).
+- **AI-Researcher, ChatReviewer, MatPlotAgent** carry **no license** and are
+  "all rights reserved" by default.
+
+See **[SOURCES.md](SOURCES.md)** for the complete attribution table
+(repository URLs, license per source, which skills derive from which source)
+and **[LICENSE](LICENSE)** for the terms applied to original material added in
+this fork. Inherited and derived material remains governed by its respective
+upstream license.
